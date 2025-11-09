@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Lab — 3D друк та моделювання</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <h1>3D Lab</h1>
+      <p>3D друк, моделювання та відновлення запчастин під замовлення</p>
+      <a href="#contact" class="btn">Замовити зараз</a>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <div class="container">
+      <h2>Наші послуги</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>3D друк</h3>
+          <p>Друкуємо моделі будь-якої складності з PLA, PETG, ABS та інших матеріалів.</p>
+        </div>
+        <div class="card">
+          <h3>3D моделювання</h3>
+          <p>Створюємо цифрові 3D-моделі по кресленнях або фотографіях.</p>
+        </div>
+        <div class="card">
+          <h3>Відновлення запчастин</h3>
+          <p>Виготовляємо або відтворюємо деталі, які вже не випускаються.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <div class="container">
+      <h2>Наші роботи</h2>
+      <div class="grid images">
+        <img src="https://via.placeholder.com/300x200" alt="3D print example">
+        <img src="https://via.placeholder.com/300x200" alt="3D modeling">
+        <img src="https://via.placeholder.com/300x200" alt="Parts restoration">
+      </div>
+    </div>
+  </section>
+
+<!-- PRICES -->
+<section class="prices">
+  <div class="container">
+    <h2>Ціни на послуги</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>3D друк</h3>
+        <p>Від <strong>10 грн/г</strong> (PLA, PETG, ABS)</p>
+        <ul>
+          <li>Точність до 0.1 мм</li>
+          <li>Швидке виконання</li>
+          <li>Вибір кольору та матеріалу</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>3D моделювання</h3>
+        <p>Від <strong>300 грн</strong> за модель</p>
+        <ul>
+          <li>По кресленнях або фото</li>
+          <li>Формати STL, STEP, OBJ</li>
+          <li>Підготовка до друку</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Відновлення деталей</h3>
+        <p>Від <strong>200 грн</strong> за деталь</p>
+        <ul>
+          <li>Реверс-інжиніринг</li>
+          <li>Виготовлення аналогів</li>
+          <li>Швидке погодження</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Зв’яжіться з нами</h2>
+      <p>Опишіть задачу або надішліть фото деталі для відновлення</p>
+      <form action="https://api.web3forms.com/submit" method="POST" id="contactForm">
+  <input type="hidden" name="access_key" value="1a0b0e4e-ffc6-4d69-9020-4b3cfd052c51">
+  <input type="text" name="name" placeholder="Ваше ім’я" required>
+  <input type="email" name="email" placeholder="Email або телефон" required>
+  <textarea name="message" placeholder="Опишіть запит..." required></textarea>
+  <button type="submit" class="btn">Надіслати</button>
+</form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 3D Lab — 3D друк, моделювання, відновлення</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
